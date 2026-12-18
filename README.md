@@ -6,9 +6,7 @@ This project analyses manufacturing production data to evaluate production effic
 
 The objective was to uncover operational inefficiencies and provide data-driven recommendations for improving manufacturing productivity.
 
-## Dashboard Preview
-
-![Manufacturing Dashboard](dashboard_overview.png)
+![Manufacturing Dashboard](Manufacturing_Dashboard%201.png)
 
 ## Tools Used
 - **PostgreSQL:** Data cleaning, transformation, querying and analysis.
